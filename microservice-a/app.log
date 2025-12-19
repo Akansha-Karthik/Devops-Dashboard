@@ -1,0 +1,27 @@
+2025-12-19 16:19:11,169 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.103:5000
+2025-12-19 16:19:11,169 INFO [33mPress CTRL+C to quit[0m
+2025-12-19 16:22:15,729 INFO 127.0.0.1 - - [19/Dec/2025 16:22:15] "GET /health HTTP/1.1" 200 -
+2025-12-19 16:22:15,781 INFO 127.0.0.1 - - [19/Dec/2025 16:22:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-19 16:22:46,302 INFO Status API called
+2025-12-19 16:22:48,337 INFO 127.0.0.1 - - [19/Dec/2025 16:22:48] "GET /status HTTP/1.1" 200 -
+2025-12-19 16:23:42,460 INFO Dashboard accessed
+2025-12-19 16:23:42,465 INFO 127.0.0.1 - - [19/Dec/2025 16:23:42] "GET / HTTP/1.1" 200 -
+2025-12-19 16:23:44,326 INFO Status API called
+2025-12-19 16:23:46,360 INFO 127.0.0.1 - - [19/Dec/2025 16:23:46] "GET /status HTTP/1.1" 200 -
+2025-12-19 16:23:47,075 INFO Status API called
+2025-12-19 16:23:49,098 INFO 127.0.0.1 - - [19/Dec/2025 16:23:49] "GET /status HTTP/1.1" 200 -
+2025-12-19 16:28:22,539 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.103:5000
+2025-12-19 16:28:22,539 INFO [33mPress CTRL+C to quit[0m
+2025-12-19 16:28:37,210 INFO 127.0.0.1 - - [19/Dec/2025 16:28:37] "GET /health HTTP/1.1" 200 -
+2025-12-19 16:29:10,521 INFO Status API called
+2025-12-19 16:29:12,556 INFO 127.0.0.1 - - [19/Dec/2025 16:29:12] "GET /status HTTP/1.1" 200 -
+2025-12-19 16:29:46,049 INFO Dashboard accessed
+2025-12-19 16:29:46,050 INFO 127.0.0.1 - - [19/Dec/2025 16:29:46] "GET / HTTP/1.1" 200 -
+2025-12-19 16:29:48,047 INFO Status API called
+2025-12-19 16:29:50,076 INFO 127.0.0.1 - - [19/Dec/2025 16:29:50] "GET /status HTTP/1.1" 200 -
